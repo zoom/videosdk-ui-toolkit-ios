@@ -1,0 +1,31 @@
+Package.swift
+  s_d09e7545d973e0::t_1088b4d1bda6e9 62
+  s_d09e7545d973e0::t_9da60279a4b36b 54
+  s_d09e7545d973e0::t_25b903e3601630 33,37,41,45,49,53,57,61,65,69
+  s_d09e7545d973e0::t_0b0c4864007f3c 66
+  s_d09e7545d973e0::t_be520d43bbba80 38
+  s_d09e7545d973e0::t_16d94483956391 70
+  s_d09e7545d973e0::t_2469d62afcd600 34
+  s_d09e7545d973e0::t_a71ed75bbeb418 42
+  s_d09e7545d973e0::t_3d0741922461f3 58
+  s_d09e7545d973e0::t_7042ffb015ecf4 46
+  s_d09e7545d973e0::t_4a6255e602d987 50
+version.txt
+  s_d09e7545d973e0::t_06272d8842792a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "dda5a71de1bec631d71057b11256723990e7760d",
+  "prompts": {},
+  "sessions": {
+    "s_d09e7545d973e0": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e33f78ec-c1cf-475b-9b69-3352b46ee3f8",
+        "model": "grok-4.7"
+      },
+      "human_author": "Cameron Dempsey <cameron.dempsey@zoom.us>"
+    }
+  }
+}
